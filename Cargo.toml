@@ -1,0 +1,3 @@
+[workspace]
+members = ["pow-hash-cli"]
+resolver = "2"
